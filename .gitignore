@@ -1,0 +1,29 @@
+# Local artifacts
+/build/
+/bin/
+/obj/
+.vs/
+*.user
+*.suo
+*.exe
+*.pdb
+*.log
+*.writing
+*.zip
+
+# Personal projects, drafts and media
+*.gstory
+*.gpcm
+*.ini
+*.wav
+*.mp3
+*.flac
+*.aac
+*.m4a
+*.mp4
+*.mov
+*.mkv
+*.webm
+草稿/
+test-prefs/
+.env*
